@@ -1,0 +1,1 @@
+"use strict";(self.rspackChunkyearbook=self.rspackChunkyearbook||[]).push([[1630],{5901(e,r,s){s.d(r,{createTreemapServices:()=>a.d});var a=s(4014);s(1730)}}]);

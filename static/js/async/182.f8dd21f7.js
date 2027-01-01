@@ -1,0 +1,1 @@
+"use strict";(self.rspackChunkyearbook=self.rspackChunkyearbook||[]).push([[182],{2325(e,r,s){s.d(r,{createPacketServices:()=>a.$});var a=s(3858);s(1730)}}]);

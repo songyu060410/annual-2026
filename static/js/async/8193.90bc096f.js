@@ -1,0 +1,1 @@
+"use strict";(self.rspackChunkyearbook=self.rspackChunkyearbook||[]).push([[8193],{7064(s,r,e){e.r(s.exports={})}}]);
